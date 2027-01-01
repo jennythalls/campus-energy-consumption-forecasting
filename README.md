@@ -12,7 +12,7 @@ How can campus operators anticipate hourly energy demand across buildings with d
 | --- | ---: |
 | Labelled observations | 8,000 |
 | Buildings / building types | 12 / 8 |
-| Engineered features | 35 → 84 |
+| Input features before and after interactions | 35 → 84 |
 | Baseline linear regression validation RMSE | 3.6464 |
 | Final linear regression validation RMSE | **3.1116** |
 | Relative reduction in validation RMSE | **14.7%** |
@@ -20,7 +20,7 @@ How can campus operators anticipate hourly energy demand across buildings with d
 | Final validation R² | 0.9710 |
 | Predictions generated for unlabelled competition inputs | 3,000 |
 
-Results are taken from the team's final notebook and technical report. The RMSE values describe the **internal 80/20 validation split**, not the organisers' external checking tool or an official competition leaderboard score.
+Results are taken from the team's final notebook and technical report. In the notebook, “Test RMSE” refers to the labelled holdout. The 3,000 unlabelled competition rows were used only for generating predictions. The RMSE values describe the **internal 80/20 validation split**, not the organisers' external checking tool or an official competition leaderboard score.
 
 ## Final model comparison
 
@@ -33,7 +33,7 @@ All four models were evaluated using the same engineered features and holdout ob
 | Gradient Boosting (default) | 3.5291 | 3.7978 | 2.9692 | 0.9568 |
 | Decision Tree (tuned) | 3.6427 | 4.5894 | 3.4352 | 0.9370 |
 
-**Key finding:** building-specific interactions lowered linear regression's validation RMSE from 3.6464 to 3.1116, with essentially no recorded train–validation gap. On this evaluation, the engineered linear model performed better than the tested tree-based alternatives. The default decision tree, in comparison, achieved zero training RMSE but 5.2529 validation RMSE, demonstrating a substantial overfitting gap.
+**Key finding:** building-type interactions lowered linear regression's validation RMSE from 3.6464 to 3.1116, with essentially no recorded train–validation gap. On this evaluation, the engineered linear model performed better than the tested tree-based alternatives. The default decision tree, in comparison, achieved zero training RMSE but 5.2529 validation RMSE, demonstrating a substantial overfitting gap.
 
 ## Approach
 
