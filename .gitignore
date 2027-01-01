@@ -1,0 +1,15 @@
+# Competition data and generated outputs
+/data/*
+!/data/README.md
+/outputs/
+*.pkl
+*.joblib
+
+# Python / Jupyter files
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
